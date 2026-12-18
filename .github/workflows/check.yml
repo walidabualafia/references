@@ -1,0 +1,21 @@
+name: check
+on: [push, pull_request]
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y zsh
+      - name: Syntax check
+        run: zsh -n ref.zsh
+      - name: Smoke test
+        run: |
+          zsh -c '
+            REF_DIR=$PWD; source ./ref.zsh
+            topics=$(ref)
+            print -r -- "$topics"
+            [[ $topics != *README* && $topics != *CONTRIBUTING* ]]
+            for t in ${(f)topics}; do ref $t > /dev/null; done
+            ! ref does-not-exist 2>/dev/null
+            ! ref a/b 2>/dev/null
+          '

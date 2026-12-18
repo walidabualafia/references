@@ -1,0 +1,46 @@
+# Contributing
+
+Thanks for helping out. New sheets, fixes to existing ones and
+improvements to `ref.zsh` are all welcome.
+
+## Adding a sheet
+
+- Name it `topic.md`, using lowercase letters, digits and hyphens.
+  The name is what people type after `ref`.
+- Start with a single `# Title` line.
+- Keep it scannable. Use short sections, prefer tables of
+  `command | what it does`, and keep explanations to a line or two.
+- Keep lines at about 72 characters so the sheet reads well in
+  `less` and narrow terminals.
+- Prefer widely available tools, and say when a command is
+  OS-specific.
+- Check that it renders: `ref topic`, or `glow -p topic.md`.
+
+A minimal skeleton:
+
+```markdown
+# Tool name · ref topic
+
+One sentence on what this sheet is for.
+
+## Section
+
+| Command | What it does |
+|---|---|
+| `tool --flag` | Short description |
+```
+
+## Changing `ref.zsh`
+
+- Keep it dependency-free beyond zsh. glow stays optional.
+- Run `zsh -n ref.zsh` to check syntax, then source it and try
+  `ref`, `ref <topic>`, `ref missing` and `ref a/b`.
+
+## Pull requests
+
+1. Fork and create a branch.
+2. Make your change and check it with `ref`.
+3. Open a pull request describing what you added or changed.
+
+Personal or very niche sheets are better kept in your fork.
+That's what forks are for.
