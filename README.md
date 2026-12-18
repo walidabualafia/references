@@ -35,6 +35,7 @@ source "$REF_DIR/ref.zsh"
 | Topic | What it covers |
 |---|---|
 | `cli` | Modern macOS terminal tools: eza, zoxide, fzf, fd, rg, bat, glow, and friends |
+| `cli/<tool>` | One sheet per tool: bat, brew, eza, fd, fzf, gh, git, glow, jq, mise, rg, starship, yq, zoxide |
 | `uv` | Moving from Conda or venv/pip to uv |
 
 ## Add your own
