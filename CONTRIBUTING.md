@@ -6,7 +6,8 @@ improvements to `ref.zsh` are all welcome.
 ## Adding a sheet
 
 - Save it as `refs/topic.md`, using lowercase letters, digits and
-  hyphens. The name is what people type after `ref`.
+  hyphens. The name is what people type after `ref`. Subfolders such
+  as `refs/python/pytest.md` are fine for grouping related sheets.
 - Start with a single `# Title` line.
 - Keep it scannable. Use short sections, prefer tables of
   `command | what it does`, and keep explanations to a line or two.
@@ -34,7 +35,8 @@ One sentence on what this sheet is for.
 
 - Keep it dependency-free beyond zsh. glow stays optional.
 - Run `zsh -n ref.zsh` to check syntax, then source it and try
-  `ref`, `ref <topic>`, `ref missing` and `ref a/b`.
+  `ref`, `ref <topic>`, `ref <folder>/<topic>`, `ref missing` and
+  `ref ../x`.
 
 ## Pull requests
 

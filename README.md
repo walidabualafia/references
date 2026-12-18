@@ -1,7 +1,8 @@
 # references
 
 Personal cheat sheets you can read straight from the terminal.
-Each Markdown file in [`refs/`](refs) becomes a topic for the `ref` command.
+Each Markdown file in [`refs/`](refs), at any depth, becomes a topic for
+the `ref` command.
 
 ```console
 $ ref
@@ -40,6 +41,11 @@ source "$REF_DIR/ref.zsh"
 
 1. Create a file such as `refs/docker.md`.
 2. Run `ref docker`.
+
+Group sheets in subfolders if you like. `refs/python/pytest.md` opens with
+`ref python/pytest`, or just `ref pytest` as long as no other sheet has
+that name. When two sheets share a name, `ref` lists both so you can
+pick.
 
 ```text
 .
