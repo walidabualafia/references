@@ -1,14 +1,13 @@
-# Source once from ~/.zshrc. Each NAME.md in the references directory
-# becomes `ref NAME`. Files starting with an uppercase letter (README.md,
-# CONTRIBUTING.md, ...) are project docs and are not listed as topics.
+# Source once from ~/.zshrc. Each refs/NAME.md in this repository
+# becomes `ref NAME`.
 #
-# The directory defaults to ~/.references; set REF_DIR to use another.
+# The repository defaults to ~/.references; set REF_DIR to use another.
 ref() {
   emulate -L zsh
-  local root="${REF_DIR:-$HOME/.references}" name file
+  local root="${REF_DIR:-$HOME/.references}/refs" name file
   if (( $# == 0 )); then
     local -a docs
-    docs=("$root"/[a-z0-9]*.md(N.))
+    docs=("$root"/*.md(N.))
     if (( $#docs )); then
       print -rl -- "${docs[@]:t:r}"
     else

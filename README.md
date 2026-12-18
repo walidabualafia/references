@@ -1,13 +1,13 @@
 # references
 
 Personal cheat sheets you can read straight from the terminal.
-Each Markdown file in this repository becomes a topic for the `ref` command.
+Each Markdown file in [`refs/`](refs) becomes a topic for the `ref` command.
 
 ```console
 $ ref
 cli
 uv
-$ ref uv        # opens uv.md in glow (or less)
+$ ref uv        # opens refs/uv.md in glow (or less)
 $ ref cli | rg fzf
 ```
 
@@ -38,11 +38,16 @@ source "$REF_DIR/ref.zsh"
 
 ## Add your own
 
-1. Create a lowercase file such as `docker.md` in the references directory.
+1. Create a file such as `refs/docker.md`.
 2. Run `ref docker`.
 
-Files that start with an uppercase letter (`README.md`, `CONTRIBUTING.md`)
-are treated as project docs and are not listed by `ref`.
+```text
+.
+├── ref.zsh          # the ref command
+└── refs/            # one Markdown file per topic
+    ├── cli.md
+    └── uv.md
+```
 
 ## Make it yours
 

@@ -5,8 +5,8 @@ improvements to `ref.zsh` are all welcome.
 
 ## Adding a sheet
 
-- Name it `topic.md`, using lowercase letters, digits and hyphens.
-  The name is what people type after `ref`.
+- Save it as `refs/topic.md`, using lowercase letters, digits and
+  hyphens. The name is what people type after `ref`.
 - Start with a single `# Title` line.
 - Keep it scannable. Use short sections, prefer tables of
   `command | what it does`, and keep explanations to a line or two.
@@ -14,7 +14,7 @@ improvements to `ref.zsh` are all welcome.
   `less` and narrow terminals.
 - Prefer widely available tools, and say when a command is
   OS-specific.
-- Check that it renders: `ref topic`, or `glow -p topic.md`.
+- Check that it renders: `ref topic`, or `glow -p refs/topic.md`.
 
 A minimal skeleton:
 
