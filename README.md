@@ -36,7 +36,11 @@ source "$REF_DIR/ref.zsh"
 |---|---|
 | `cli` | Modern macOS terminal tools: eza, zoxide, fzf, fd, rg, bat, glow, and friends |
 | `cli/<tool>` | One sheet per tool: bat, brew, eza, fd, fzf, gh, git, glow, jq, mise, rg, starship, yq, zoxide |
-| `uv` | Moving from Conda or venv/pip to uv |
+| `cli/uv` | Moving from Conda or venv/pip to uv |
+| `github/release` | Tag a version, wait for the build, deploy by digest, roll back |
+| `github/sync` | Update a local clone, rebase a branch, delete old branches |
+| `github/tag` | Tag past commits as versions, push the tags, publish releases |
+| `python/marimo` | Reactive notebooks: edit, run as apps, convert and export |
 
 ## Add your own
 

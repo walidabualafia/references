@@ -31,6 +31,17 @@ One sentence on what this sheet is for.
 | `tool --flag` | Short description |
 ```
 
+### With Claude Code
+
+The repo ships a `/new-ref` skill. Run `claude` in the repo, then
+`/new-ref docker` or `/new-ref python/pytest`. It checks commands
+against your installed version, writes the sheet in this style and
+runs the style checker. You can run the checker yourself:
+
+```sh
+.claude/skills/new-ref/check-ref.sh refs/python/pytest.md
+```
+
 ## Changing `ref.zsh`
 
 - Keep it dependency-free beyond zsh. glow stays optional.
